@@ -211,3 +211,4 @@ quran-academy-lms/
 ├── public/
 ├── README.md
 └── ARCHITECTURE.md
+```
